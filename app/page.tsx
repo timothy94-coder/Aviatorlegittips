@@ -10,7 +10,7 @@ const CONFIG = {
   headline: "Join Our Community",
   subheadline: "Get updates, resources, and support — all in one place.",
   ctaText: "JOIN WHATSAPP GROUP",
-  whatsappLink: "https://chat.whatsapp.com/CjcuFenFBRxBJ0iOehSk2q?s=cl&p=a&ilr=4",
+  whatsappLink: "https://chat.whatsapp.com/D4roYUfFZLc72PdVSTDPpH?s=cl&p=a&ilr=0",
   features: [
     {
       title: "Daily Updates",
